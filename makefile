@@ -29,5 +29,5 @@ swag:
 
 run:
 	air
-generate:
+gen-graphql:
 	go tool gqlgen generate
